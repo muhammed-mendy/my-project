@@ -328,3 +328,13 @@ input{
 .put {
     padding: 39px 0px;
 }
+
+textarea{
+    width: 100%;
+    padding: 8px 4px;
+    border-radius: 8px;
+    border: 1px solid #ba9393;
+    /* margin-bottom: 19px; */
+    /* margin: 0 auto; */
+    height: 20vh;
+}
